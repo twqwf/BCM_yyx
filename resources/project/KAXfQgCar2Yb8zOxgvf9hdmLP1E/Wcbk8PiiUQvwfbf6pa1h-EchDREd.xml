@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Info Type="StartUp" Visible="0" Icon="" File="utilities/setup_working_env.m" Name="setup_working_env">
+    <Extension Value="bb8b61ac-cc80-47bd-8f40-9971d851a5a0" Name="StartUpPrev" />
+</Info>
